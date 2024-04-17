@@ -70,5 +70,22 @@ Deze is perfect!
 
 # Kleur & Kleurenblindheid
 
+Ik heb de website getest op kleurcontrast. Op deze website wordt in de header en de heading van de artikelen gebruik gemaakt van rode tekst en wit achtergrond en andersom. Hierbij is het contrast voor normale tekst niet groot en slaagt dit dus niet voor 'AAA' volgens WCAG. 
+
+<img width="476" alt="Scherm­afbeelding 2024-04-17 om 20 34 01" src="https://github.com/zainablfz/break-the-web/assets/144009548/4dab8e2f-e1f3-4c74-aac8-82b2528cb7a8">
+<img width="472" alt="Scherm­afbeelding 2024-04-17 om 20 28 10" src="https://github.com/zainablfz/break-the-web/assets/144009548/1963b985-e981-4bf2-a0ea-c364850fa036">
+
+## Kleurenfilters mac instellingen
+
+De kleurenfilters in de Mac-instellingen zijn een toegankelijkheidsfunctie die ontworpen is om gebruikers te helpen die moeite hebben met het onderscheiden van bepaalde kleuren of die baat hebben bij het aanpassen van het kleurenpalet van het scherm om comfortabeler te kunnen werken. Deze functie is met name handig voor mensen met kleurenblindheid of andere visuele beperkingen.
+
+Er zijn verschillende filters beschikbaar, waaronder:
+
+* **Grijstinten**: Dit filter converteert het kleurenpalet van het scherm naar grijstinten, waardoor het contrast verbetert en tekst gemakkelijker leesbaar wordt voor sommige gebruikers.
+* **Rood/groen-filter**: Dit filter past de kleurweergave aan om de verschillen tussen rood en groen te vergroten, waardoor mensen met protanopie (moeite met het onderscheiden van rood en groen) of deuteranopie (moeite met het onderscheiden van rood en groen) geholpen worden.
+* **Groen/rood-filter**: Dit is het omgekeerde van het vorige filter, ontworpen voor mensen met protanomalie of deuteranomalie, waarbij de verschillen tussen groen en rood worden vergroot.
+* **Blauw/geel-filter**: Dit filter is nuttig voor mensen met tritanopie (moeite met het onderscheiden van blauw en geel), omdat het de kleurweergave aanpast om de verschillen tussen blauw en geel te vergroten.
+* **Aangepaste kleurfilter**: Dit filter biedt meer aanpassingsmogelijkheden, waaronder de mogelijkheid om de tint en intensiteit van specifieke kleuren aan te passen aan de behoeften van de gebruiker.
+
 
 # Muis / Trackpad
