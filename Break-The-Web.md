@@ -66,3 +66,9 @@ Deze is perfect!
 * Total Blocking Time (TBT) meet hoe lang het duurt voordat de browser van een gebruiker kan reageren op interacties met een webpagina. Dit betekent dat het de tijd meet die nodig is om te reageren op gebruikersacties, zoals het klikken op een knop of het invullen van een formulier.
 * TBT is belangrijk omdat het de gebruikerservaring direct beïnvloedt. Als de TBT te lang is, kan dit resulteren in een trage, wat de gebruiker kan frustreren en leiden tot een vervelende ervaring op de website.
 * Om de TBT te verbeteren, kunnen webontwikkelaars verschillende tactieken toepassen, zoals het minimaliseren van de hoeveelheid JavaScript op de pagina, het optimaliseren van de serverresponstijd en het verminderen van de tijd die nodig is om scripts uit te voeren.
+
+
+# Kleur & Kleurenblindheid
+
+
+# Muis / Trackpad
