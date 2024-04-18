@@ -134,6 +134,45 @@ Er zijn verschillende filters beschikbaar, waaronder:
 * **Aangepaste kleurfilter**: Dit filter biedt meer aanpassingsmogelijkheden, waaronder de mogelijkheid om de tint en intensiteit van specifieke kleuren aan te passen aan de behoeften van de gebruiker.
 
 
+***
+
+### Grijstinten
+
+Zo ziet de website eruit met het grijstinten kleurfilter:
+
+<img width="1437" alt="Scherm­afbeelding 2024-04-18 om 13 54 51" src="https://github.com/zainablfz/break-the-web/assets/144009548/74c2c370-e92e-4b0b-b17b-767133010b99">
+
+***
+
+
+### Rood/groen filter (protanopia)
+
+Zo ziet de website eruit met het rood/groen kleurfilter:
+
+<img width="1435" alt="Scherm­afbeelding 2024-04-18 om 13 56 48" src="https://github.com/zainablfz/break-the-web/assets/144009548/07b9aa07-4e6b-4e79-a6cb-ac664167dde2">
+
+### Groen/rood filter (deuteranopia)
+
+Zo ziet de website eruit met het groen/rood kleurfilter:
+
+<img width="1437" alt="Scherm­afbeelding 2024-04-18 om 13 57 51" src="https://github.com/zainablfz/break-the-web/assets/144009548/0739f1f2-462f-4c40-abe5-7651e7b5f74d">
+
+### Blauw/geel filter (tritanopia)
+
+Zo ziet de website eruit met het blauw/geel kleurfilter:
+
+<img width="1437" alt="Scherm­afbeelding 2024-04-18 om 13 58 42" src="https://github.com/zainablfz/break-the-web/assets/144009548/bd6a35ce-ce16-417f-bfd3-a2b9124265ee">
+
+### Kleurtint
+
+Zo ziet de website eruit met het kleurtint filter:
+
+<img width="1437" alt="Scherm­afbeelding 2024-04-18 om 13 59 31" src="https://github.com/zainablfz/break-the-web/assets/144009548/4f2b3075-69fe-48a4-af13-76a7e57ba94b">
+
+
+***
+
+
 # Muis / Trackpad
 
 Wanneer een gebruiker geen muis/trackpad kan gebruiken, kunnen zij gebruik maken van het tabben door websites heen om toch deze te bekijken. De website van SCPB'22 is redelijk goed doorheen te tabben. De focus state bestaat uit een rode omlijning om het element heen. 
