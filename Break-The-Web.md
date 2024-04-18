@@ -88,29 +88,29 @@ Hier heb ik uitgelegd wat de punten zijn die uit de diagnostische gegevens zijn 
 
 ### Hoe kan je dit verbeteren?
 
-**De impact van code van derden beperken**:
+* **De impact van code van derden beperken**:
 * Identificeer welke externe scripts en services de primaire thread blokkeren en beoordeel of ze essentieel zijn voor de functionaliteit van de website.
 * Overweeg alternatieven zoals het gebruik van asynchrone of uitgestelde laden voor niet-kritieke externe scripts.
 * Implementeer lazy loading voor externe scripts die niet onmiddellijk nodig zijn voor de initiële paginalaadprestaties.
-**Verwijder bronnen die de weergave blokkeren**:
+* **Verwijder bronnen die de weergave blokkeren**:
 * Analyseer de kritieke render-pad van de pagina om te identificeren welke bronnen de weergave blokkeren.
 * Optimaliseer de volgorde van CSS- en JavaScript-lading om render-blokkerende bronnen te minimaliseren.
 * Overweeg het gebruik van het async of defer attribuut voor scripts om ze asynchroon te laden zonder de weergave te blokkeren.
-**Beperk niet-gebruikte CSS**:
+* **Beperk niet-gebruikte CSS**:
 * Ongebruikte CSS-regels identificeren en verwijderen.
 * Overweeg het toepassen van CSS op specifieke pagina's of elementen in plaats van het toevoegen van algemene regels die mogelijk niet worden gebruikt.
-**Lever afbeeldingen in moderne indelingen**:
+* **Lever afbeeldingen in moderne indelingen**:
 * Converteer afbeeldingen naar moderne formaten.
 * Implementeer een fallback-strategie voor browsers die geen moderne afbeeldingsindelingen ondersteunen, bijvoorbeeld door JPEG- of PNG-versies van afbeeldingen aan te bieden.
-**Geef afbeeldingen het juiste formaat**:
+* **Geef afbeeldingen het juiste formaat**:
 * Schaal afbeeldingen naar de juiste afmetingen voordat ze worden geüpload naar de server.
 * Voeg de width en height attributen toe aan afbeeldingselementen om de lay-outstabiliteit te verbeteren en onnodige schaling door de browser te voorkomen.
-**Beperk niet-gebruikt JavaScript**:
+* **Beperk niet-gebruikt JavaScript**:
 * Identificeer en verwijder niet-gebruikte JavaScript-bestanden en functies met behulp van tools voor code-analyse.
 * Maak gebruik van code splitting om alleen de JavaScript-code te laden die nodig is voor specifieke pagina's of functionaliteit.
-**Verklein JavaScript**:
+* **Verklein JavaScript**:
 * Vermijd het gebruik van niet-essentiële opmaak in JavaScript-code en optimaliseer waar mogelijk de code.
-**Afbeelding voor Grootste weergave met content (LCP) vooraf laden**:
+* **Afbeelding voor Grootste weergave met content (LCP) vooraf laden**:
 * Identificeer de afbeelding die de grootste weergave met content (LCP) beïnvloedt en laad deze vooraf met behulp van het preload attribuut.
 * Overweeg om belangrijke afbeeldingen die de LCP beïnvloeden bovenaan de pagina te plaatsen om hun laadtijd te minimaliseren.
 
