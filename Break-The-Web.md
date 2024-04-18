@@ -20,7 +20,7 @@ De website heeft een score van 54 voor mobiele versie. Het scheelt niet veel van
 
 ***
 
-# Uitleg van de termen
+# Uitleg van de performance termen
 
 ## First Contentful Paint (FCP)
 
