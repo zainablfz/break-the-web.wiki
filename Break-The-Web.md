@@ -89,3 +89,13 @@ Er zijn verschillende filters beschikbaar, waaronder:
 
 
 # Muis / Trackpad
+
+Wanneer een gebruiker geen muis/trackpad kan gebruiken, kunnen zij gebruik maken van het tabben door websites heen om toch deze te bekijken. De website van SCPB'22 is redelijk goed doorheen te tabben. De focus state bestaat uit een rode omlijning om het element heen. 
+
+<img width="113" alt="Scherm­afbeelding 2024-04-18 om 13 03 42" src="https://github.com/zainablfz/break-the-web/assets/144009548/da9a84b2-2176-40e8-a158-90ccc6cd390d">
+<img width="800" alt="Scherm­afbeelding 2024-04-18 om 13 13 42" src="https://github.com/zainablfz/break-the-web/assets/144009548/1305d9c6-3e32-4a50-b049-d86e50428856">
+
+
+In de slideshow die op de homepagina staat hebben alle elementen hierin ook een focus state. Alleen wanneer er gefocust wordt op een van de bolletjes in de puntnavigatie ga je niet naar de volgende slide, wat wel jammer is. 
+Na deze slideshow moet je een paar keer tabben voordat je naar de nieuwsartikelen gaat, in deze tijd zie je eigenlijk niet waar je momenteel bent. Hierbij heb ik ontdekt dat je aan het tabben bent in het menu (dropdown) en dit dus niet kan zien, dit is eigenlijk ook niet zo'n logische volgorde, aangezien je hier al doorheen moest zijn wanneer je aan het tabben bent in het menu en dit werd toen overgeslagen.
+Naast deze aandachtspunten is deze pagina goed te gebruiken zonder muis/trackpad. 
