@@ -152,6 +152,8 @@ Zo ziet de website eruit met het rood/groen kleurfilter:
 <img width="1118" alt="Scherm­afbeelding 2024-04-18 om 14 14 22" src="https://github.com/zainablfz/break-the-web/assets/144009548/cdb8f4bf-41cb-4e94-981d-c1088c75b281">
 
 
+***
+
 
 ### Groen/rood filter (deuteranopia)
 
@@ -159,11 +161,16 @@ Zo ziet de website eruit met het groen/rood kleurfilter:
 
 <img width="1121" alt="Scherm­afbeelding 2024-04-18 om 14 13 53" src="https://github.com/zainablfz/break-the-web/assets/144009548/7c756b9b-413e-4ba2-abb1-137d6447716c">
 
+***
+
+
 ### Blauw/geel filter (tritanopia)
 
 Zo ziet de website eruit met het blauw/geel kleurfilter:
 
 <img width="1105" alt="Scherm­afbeelding 2024-04-18 om 14 16 20" src="https://github.com/zainablfz/break-the-web/assets/144009548/3225ff70-589c-4a0a-a01c-749859800ebb">
+
+***
 
 
 ### Kleurtint
