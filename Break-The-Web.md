@@ -140,7 +140,7 @@ Er zijn verschillende filters beschikbaar, waaronder:
 
 Zo ziet de website eruit met het grijstinten kleurfilter:
 
-<img width="1437" alt="Scherm­afbeelding 2024-04-18 om 13 54 51" src="https://github.com/zainablfz/break-the-web/assets/144009548/74c2c370-e92e-4b0b-b17b-767133010b99">
+<img width="1117" alt="Scherm­afbeelding 2024-04-18 om 14 08 27" src="https://github.com/zainablfz/break-the-web/assets/144009548/ae92e8b7-5e86-4679-9dee-d6cb4990d26a">
 
 ***
 
@@ -149,26 +149,28 @@ Zo ziet de website eruit met het grijstinten kleurfilter:
 
 Zo ziet de website eruit met het rood/groen kleurfilter:
 
-<img width="1435" alt="Scherm­afbeelding 2024-04-18 om 13 56 48" src="https://github.com/zainablfz/break-the-web/assets/144009548/07b9aa07-4e6b-4e79-a6cb-ac664167dde2">
+<img width="1118" alt="Scherm­afbeelding 2024-04-18 om 14 14 22" src="https://github.com/zainablfz/break-the-web/assets/144009548/cdb8f4bf-41cb-4e94-981d-c1088c75b281">
+
+
 
 ### Groen/rood filter (deuteranopia)
 
 Zo ziet de website eruit met het groen/rood kleurfilter:
 
-<img width="1437" alt="Scherm­afbeelding 2024-04-18 om 13 57 51" src="https://github.com/zainablfz/break-the-web/assets/144009548/0739f1f2-462f-4c40-abe5-7651e7b5f74d">
+<img width="1121" alt="Scherm­afbeelding 2024-04-18 om 14 13 53" src="https://github.com/zainablfz/break-the-web/assets/144009548/7c756b9b-413e-4ba2-abb1-137d6447716c">
 
 ### Blauw/geel filter (tritanopia)
 
 Zo ziet de website eruit met het blauw/geel kleurfilter:
 
-<img width="1437" alt="Scherm­afbeelding 2024-04-18 om 13 58 42" src="https://github.com/zainablfz/break-the-web/assets/144009548/bd6a35ce-ce16-417f-bfd3-a2b9124265ee">
+<img width="1105" alt="Scherm­afbeelding 2024-04-18 om 14 16 20" src="https://github.com/zainablfz/break-the-web/assets/144009548/3225ff70-589c-4a0a-a01c-749859800ebb">
+
 
 ### Kleurtint
 
 Zo ziet de website eruit met het kleurtint filter:
 
-<img width="1437" alt="Scherm­afbeelding 2024-04-18 om 13 59 31" src="https://github.com/zainablfz/break-the-web/assets/144009548/4f2b3075-69fe-48a4-af13-76a7e57ba94b">
-
+<img width="1118" alt="Scherm­afbeelding 2024-04-18 om 14 14 39" src="https://github.com/zainablfz/break-the-web/assets/144009548/f10d398d-8b2d-4499-878d-808b3f41bf7d">
 
 ***
 
