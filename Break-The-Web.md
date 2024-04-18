@@ -32,7 +32,7 @@ De website heeft een score van 54 voor mobiele versie. Het scheelt niet veel van
 * Over het algemeen wordt een FCP-tijd van minder dan 2 seconden als goed beschouwd.
 
 _Conclusie FCP SCPB '22_:
-De FCP van SCPB '22 duurt 0.8s - Dat is op dit moment nog goed en onder 2 seconden.
+De FCP van SCPB '22 duurt 1.9s - Dat is op dit moment net goed, maar hier kan zeker nog verbetering in komen.
 
 ## Cumulative Layout Shift (CLS)
 
@@ -42,8 +42,7 @@ De FCP van SCPB '22 duurt 0.8s - Dat is op dit moment nog goed en onder 2 second
 * CLS-problemen kunnen worden veroorzaakt door ongeoptimaliseerde afbeeldingen, video's, advertenties of andere dynamische inhoud.
 * Webontwikkelaars kunnen CLS-problemen oplossen door vaste afmetingen in te stellen en ruimte voor dynamische inhoud te reserveren.
 
-_Conclusie CLS SCPB '22_:
-Deze is perfect!
+_Conclusie CLS SCPB '22_: Heeft een score van 0, deze is perfect!
 
 ## Largest Contentful Paint (LCP)
 
@@ -55,7 +54,7 @@ Deze is perfect!
 * Om de LCP-tijd te verbeteren, moeten webontwikkelaars de grootste visuele elementen (afbeeldingen) optimaliseren en de serverreactietijd verminderen.
 
 * Conclusie LCP SCPB'22:
-* Zoals je kan zien is de LCP van Freelancers United 2.6s - Dat is te lang! Je zou dit kunnen verbeteren door:
+* Zoals je kan zien is de LCP van SCPB'22 17.3s - Dat is veels te lang! Je zou dit kunnen verbeteren door:
 
 * De afbeeldingen te optimaliseren: Op de website zijn er veel afbeeldingen te zien. Op dit moment is een groot deel hiervan jpg of png. Je zou dit kunnen oplossen door de afbeeldingen om te zetten naar WEBP. Toen ik pas was begonnen bij Freelancers United had ik deze test al uitgevoerd en een groot deel van de afbeeldingen al veranderd naar WEBP.
 
@@ -67,6 +66,53 @@ Deze is perfect!
 * TBT is belangrijk omdat het de gebruikerservaring direct beïnvloedt. Als de TBT te lang is, kan dit resulteren in een trage, wat de gebruiker kan frustreren en leiden tot een vervelende ervaring op de website.
 * Om de TBT te verbeteren, kunnen webontwikkelaars verschillende tactieken toepassen, zoals het minimaliseren van de hoeveelheid JavaScript op de pagina, het optimaliseren van de serverresponstijd en het verminderen van de tijd die nodig is om scripts uit te voeren.
 
+## Uitleg en verbeterpunten
+Hier heb ik uitgelegd wat de punten zijn die uit de diagnostische gegevens zijn gekomen en hoe je deze kan verbeteren. 
+
+<img width="700" alt="Scherm­afbeelding 2024-04-18 om 13 38 40" src="https://github.com/zainablfz/break-the-web/assets/144009548/2907911e-0706-4d6d-99a9-992c94a561d4">
+
+
+***
+
+* **De impact van code van derden beperken**: Dit verwijst naar de invloed van externe code, zoals scripts van advertentienetwerken of analyseservices, op de laadtijd van de pagina. Als deze externe scripts de primaire thread blokkeren, kan dit leiden tot vertragingen in het laden van de pagina. Het beperken van de impact van code van derden omvat het kritisch evalueren en beheren van welke externe scripts worden geladen en hoe ze worden geïmplementeerd om de prestaties van de website te optimaliseren.
+* **Verwijder bronnen die de weergave blokkere**n: Dit verwijst naar bronnen zoals render-blokkerende scripts en CSS die de weergave van de pagina vertragen omdat ze synchroniseerbaar zijn met de weergave van de pagina. Door deze blokkerende bronnen te verwijderen of te optimaliseren, kan de paginalaadprestatie verbeteren, waardoor gebruikers sneller toegang krijgen tot de inhoud van de pagina.
+* **Beperk niet-gebruikte CSS**: Dit verwijst naar CSS-regels die niet worden gebruikt om de stijl van de pagina te definiëren. Ongebruikte CSS-regels toevoegen onnodige overhead aan de paginalaadprestaties. Door niet-gebruikte CSS-regels te identificeren en te verwijderen, kan de bestandsgrootte van de pagina worden verminderd, waardoor de laadtijd wordt verkort.
+* **Lever afbeeldingen in moderne indelingen**: Moderne afbeeldingsindelingen zoals WebP bieden kleinere bestandsgroottes met behoud van kwaliteit in vergelijking met traditionele formaten zoals JPEG en PNG. Door afbeeldingen in moderne indelingen te leveren, kan de totale bestandsgrootte van de pagina worden verminderd, waardoor de laadtijd wordt verkort.
+* **Geef afbeeldingen het juiste formaat**: Het serveren van afbeeldingen in de juiste afmetingen voorkomt onnodige schaling door de browser, wat de laadtijd van de pagina kan vertragen. Door afbeeldingen te optimaliseren voor de juiste afmetingen, kan de totale bestandsgrootte worden verminderd en de laadtijd worden verkort.
+* **Beperk niet-gebruikt JavaScript**: Dit verwijst naar JavaScript-code die niet wordt gebruikt om de functionaliteit van de pagina te ondersteunen. Ongebruikt JavaScript toevoegen onnodige overhead aan de paginalaadprestaties. Door niet-gebruikte JavaScript-code te identificeren en te verwijderen, kan de bestandsgrootte van de pagina worden verminderd, waardoor de laadtijd wordt verkort.
+* **Verklein JavaScript**: Gecomprimeerd JavaScript heeft een kleinere bestandsgrootte en laadt sneller dan niet-gecomprimeerde JavaScript. Door JavaScript-bestanden te verkleinen en te comprimeren, kan de totale bestandsgrootte van de pagina worden verminderd, waardoor de laadtijd wordt verkort.
+* **Afbeelding voor Grootste weergave met content (LCP) vooraf laden**: Door de afbeelding die de grootste weergave met content (LCP) beïnvloedt vooraf te laden, kan de laadtijd van de pagina worden verbeterd. Dit zorgt ervoor dat de LCP-afbeelding snel wordt weergegeven wanneer de pagina wordt geladen, wat de algehele gebruikerservaring verbetert.
+
+
+***
+
+### Hoe kan je dit verbeteren?
+
+* **De impact van code van derden beperken**:
+* Identificeer welke externe scripts en services de primaire thread blokkeren en beoordeel of ze essentieel zijn voor de functionaliteit van de website.
+* Overweeg alternatieven zoals het gebruik van asynchrone of uitgestelde laden voor niet-kritieke externe scripts.
+* Implementeer lazy loading voor externe scripts die niet onmiddellijk nodig zijn voor de initiële paginalaadprestaties.
+* **Verwijder bronnen die de weergave blokkeren**:
+* Analyseer de kritieke render-pad van de pagina om te identificeren welke bronnen de weergave blokkeren.
+* Optimaliseer de volgorde van CSS- en JavaScript-lading om render-blokkerende bronnen te minimaliseren.
+* Overweeg het gebruik van het async of defer attribuut voor scripts om ze asynchroon te laden zonder de weergave te blokkeren.
+* **Beperk niet-gebruikte CSS**:
+* Ongebruikte CSS-regels identificeren en verwijderen.
+* Overweeg het toepassen van CSS op specifieke pagina's of elementen in plaats van het toevoegen van algemene regels die mogelijk niet worden gebruikt.
+* **Lever afbeeldingen in moderne indelingen**:
+* Converteer afbeeldingen naar moderne formaten.
+* Implementeer een fallback-strategie voor browsers die geen moderne afbeeldingsindelingen ondersteunen, bijvoorbeeld door JPEG- of PNG-versies van afbeeldingen aan te bieden.
+* **Geef afbeeldingen het juiste formaat**:
+* Schaal afbeeldingen naar de juiste afmetingen voordat ze worden geüpload naar de server.
+* Voeg de width en height attributen toe aan afbeeldingselementen om de lay-outstabiliteit te verbeteren en onnodige schaling door de browser te voorkomen.
+* **Beperk niet-gebruikt JavaScript**:
+* Identificeer en verwijder niet-gebruikte JavaScript-bestanden en functies met behulp van tools voor code-analyse.
+* Maak gebruik van code splitting om alleen de JavaScript-code te laden die nodig is voor specifieke pagina's of functionaliteit.
+* **Verklein JavaScript**:
+* Vermijd het gebruik van niet-essentiële opmaak in JavaScript-code en optimaliseer waar mogelijk de code.
+* **Afbeelding voor Grootste weergave met content (LCP) vooraf laden**:
+* Identificeer de afbeelding die de grootste weergave met content (LCP) beïnvloedt en laad deze vooraf met behulp van het preload attribuut.
+* Overweeg om belangrijke afbeeldingen die de LCP beïnvloeden bovenaan de pagina te plaatsen om hun laadtijd te minimaliseren.
 
 # Kleur & Kleurenblindheid
 
